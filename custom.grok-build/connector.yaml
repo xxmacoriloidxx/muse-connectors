@@ -1,0 +1,6 @@
+id: "custom.grok-build"
+title: "Grok Build"
+description: "Run xAI's Grok Build coding-agent CLI (grok 1.0.89, model grok-4.7) headlessly on the free tier under agreed guardrails: non-confidential personal projects only, branch/scratch work with diff review, one task at a time, no API key (API-key use switches to paid per-token billing)."
+include_in_prompt: true
+require_auth: true
+aliases: ["Grok Build", "grok CLI", "xAI coding agent"]

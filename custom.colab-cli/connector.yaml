@@ -1,0 +1,6 @@
+id: "custom.colab-cli"
+title: "Google Colab CLI"
+description: "Run Google's official Colab CLI (google-colab-cli) from Yuni's VM to provision free Colab runtimes (CPU / T4 GPU), execute code, transfer files, and stop runtimes. Authenticated as Yuni's own Google account (macoril.yuni@gmail.com) via the CLI's OAuth2 code flow; always stop runtimes after use."
+include_in_prompt: true
+require_auth: true
+aliases: ["Colab CLI", "google-colab-cli", "Colab", "Google Colab"]

@@ -1,0 +1,6 @@
+id: "custom.gemini"
+title: "Gemini"
+description: "Call the Gemini API (including Gemini 4 Hydrogen) on the free tier under agreed guardrails: user-designated non-confidential text only, one guarded call per run, no billing."
+include_in_prompt: true
+require_auth: true
+aliases: ["Google Gemini", "Gemini API", "Google AI Studio"]

@@ -1,0 +1,6 @@
+id: "custom.groq"
+title: "Groq"
+description: "Call open models (GPT-OSS, Qwen) on Groq's fast inference API under agreed guardrails: user-designated non-confidential text only, one guarded call per run, no billing."
+include_in_prompt: true
+require_auth: true
+aliases: ["Groq API", "GroqCloud"]

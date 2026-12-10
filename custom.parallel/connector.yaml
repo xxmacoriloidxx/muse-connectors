@@ -1,0 +1,6 @@
+id: "custom.parallel"
+title: "Parallel"
+description: "Parallel MCP (web search, fetch, and cited decisions) in keyless free mode: no account, no API key, public-information queries only, because the Customer Terms allow training use of inputs and outputs."
+include_in_prompt: true
+require_auth: false
+aliases: ["Parallel MCP", "Parallel Web Systems", "parallel.ai"]

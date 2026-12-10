@@ -1,0 +1,6 @@
+id: "custom.opencode"
+title: "OpenCode"
+description: "OpenCode v2.3.2 coding-agent CLI installed in the VM. Built-in free models are listed, but headless `opencode run` currently hangs at server startup in this VM (verified 2026-11-19, cause unknown) — not yet usable as a worker. See CONNECTOR.md."
+include_in_prompt: true
+require_auth: false
+aliases: ["OpenCode", "opencode CLI"]

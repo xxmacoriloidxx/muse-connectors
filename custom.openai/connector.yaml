@@ -1,0 +1,6 @@
+id: "custom.openai"
+title: "OpenAI"
+description: "Call the OpenAI API with the user's free-plan API key under Gemini-style guardrails: user-designated non-confidential text only, one guarded call per run, no background calls. Verified 2026-11-19: only gpt-6-luna generates for free; other models return 429 credit_balance_exhausted (zero paid credits)."
+include_in_prompt: true
+require_auth: true
+aliases: ["OpenAI API", "ChatGPT API", "GPT"]
